@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="lebatt1212 — Data Scientist, Data Engineer, Cybersecurity Analyst, and CTF Player. Building low-resource AI systems, resilient data pipelines, and security-first software." />
+  <title>lebatt1212 — Data · Pipelines · Security</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <nav class="nav container">
+      <a href="#top" class="brand mono">
+        <span class="prompt">&gt;_</span> lebatt<span class="accent">1212</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#pillars">Pillars</a></li>
+        <li><a href="#stack">Stack</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#security">Security</a></li>
+        <li><a href="#connect">Connect</a></li>
+      </ul>
+      <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle color theme" title="Toggle theme">
+        <span id="theme-icon" class="mono">☀</span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero container">
+      <div class="hero-status mono">
+        <span class="dot"></span>
+        <span>available for data · ai · security collaborations</span>
+      </div>
+      <h1>
+        Engineering at the intersection of<br />
+        <span class="gradient-text">data systems</span>, <span class="gradient-text-alt">AI</span>, and <span class="gradient-text-sec">security</span>.
+      </h1>
+      <p class="hero-typing mono" aria-live="polite">
+        <span class="prompt">$</span> <span id="typed-role">Data Scientist • Data Engineer</span><span class="cursor">▋</span>
+      </p>
+      <p class="hero-sub">
+        Building low-resource speech &amp; NLP models, automated data pipelines, and security-first full-stack software across multiple languages and stacks.
+      </p>
+      <div class="hero-actions">
+        <a href="#work" class="btn btn-primary">Explore Case Studies</a>
+        <a href="https://github.com/lebatt1212" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/lebate/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">LinkedIn ↗</a>
+        <a href="mailto:261212@esp.mr" class="btn btn-ghost">Email</a>
+      </div>
+
+      <div class="hero-metrics mono">
+        <div class="metric">
+          <span class="metric-val">4+</span>
+          <span class="metric-lbl">Core Domains</span>
+        </div>
+        <div class="metric">
+          <span class="metric-val">9</span>
+          <span class="metric-lbl">Languages</span>
+        </div>
+        <div class="metric">
+          <span class="metric-val">6</span>
+          <span class="metric-lbl">Featured Builds</span>
+        </div>
+        <div class="metric">
+          <span class="metric-val">ESP</span>
+          <span class="metric-lbl">Data Club</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CORE PILLARS -->
+    <section id="pillars" class="section container">
+      <div class="section-head">
+        <p class="eyebrow mono">01 // capabilities</p>
+        <h2>Core Pillars</h2>
+      </div>
+      <div class="pillars-grid">
+        <article class="card pillar-card">
+          <div class="card-tag mono blue">DATA SCIENCE &amp; ML</div>
+          <h3>Models That Ship</h3>
+          <ul>
+            <li>Low-resource speech &amp; NLP fine-tuning (LoRA / PEFT, acoustic diffusion models)</li>
+            <li>Audio cleaning, silence trimming, and <code>-16 LUFS</code> broadcast mastering</li>
+            <li>TF-IDF retrieval, grounded LLM prompting, and reproducible notebooks</li>
+          </ul>
+        </article>
+        <article class="card pillar-card">
+          <div class="card-tag mono cyan">DATA ENGINEERING</div>
+          <h3>Reliable Pipelines</h3>
+          <ul>
+            <li>Automated ETL/ELT workflows, WebDataset sharding, and media ingestion</li>
+            <li>Relational modeling with PostgreSQL, SQLite, and SQLAlchemy</li>
+            <li>Containerized APIs and production deployment (Docker, FastAPI, Gunicorn)</li>
+          </ul>
+        </article>
+        <article class="card pillar-card">
+          <div class="card-tag mono green">CYBERSECURITY &amp; CTFS</div>
+          <h3>Security Mindset</h3>
+          <ul>
+            <li>Threat analysis, web exploitation, forensics, and reverse engineering</li>
+            <li>Secure-by-default engineering (hashing, session auth, secrets hygiene)</li>
+            <li>Competitive CTF problem-solving and exploit scripting</li>
+          </ul>
+        </article>
+        <article class="card pillar-card">
+          <div class="card-tag mono purple">SYSTEMS &amp; FULL-STACK</div>
+          <h3>Polyglot Execution</h3>
+          <ul>
+            <li>Terminal-first interfaces and automation scripts</li>
+            <li>Backend APIs (Flask, FastAPI, Django REST) and React / Next.js UIs</li>
+            <li>Low-level exploration in C/C++, Go, and Rust for tooling &amp; performance</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- TECH STACK -->
+    <section id="stack" class="section container">
+      <div class="section-head">
+        <p class="eyebrow mono">02 // toolkit</p>
+        <h2>Polyglot Tech Stack</h2>
+      </div>
+      <div class="stack-grid">
+        <div class="card stack-group">
+          <h3 class="mono">Languages</h3>
+          <div class="chips">
+            <span class="chip">Python</span>
+            <span class="chip">SQL</span>
+            <span class="chip">C</span>
+            <span class="chip">C++</span>
+            <span class="chip">Bash</span>
+            <span class="chip">TypeScript</span>
+            <span class="chip">JavaScript</span>
+            <span class="chip">Go</span>
+            <span class="chip">Rust</span>
+          </div>
+        </div>
+        <div class="card stack-group">
+          <h3 class="mono">Data Science &amp; AI</h3>
+          <div class="chips">
+            <span class="chip">PyTorch</span>
+            <span class="chip">Hugging Face</span>
+            <span class="chip">PEFT / LoRA</span>
+            <span class="chip">Jupyter</span>
+            <span class="chip">SciPy</span>
+            <span class="chip">librosa</span>
+            <span class="chip">Gemini API</span>
+            <span class="chip">Whisper STT</span>
+          </div>
+        </div>
+        <div class="card stack-group">
+          <h3 class="mono">Infra &amp; Pipelines</h3>
+          <div class="chips">
+            <span class="chip">PostgreSQL</span>
+            <span class="chip">SQLite</span>
+            <span class="chip">FastAPI</span>
+            <span class="chip">Flask</span>
+            <span class="chip">Django REST</span>
+            <span class="chip">Next.js</span>
+            <span class="chip">React</span>
+            <span class="chip">Docker</span>
+            <span class="chip">FFmpeg</span>
+            <span class="chip">Gunicorn</span>
+          </div>
+        </div>
+        <div class="card stack-group">
+          <h3 class="mono">Security &amp; CTF</h3>
+          <div class="chips">
+            <span class="chip">Linux</span>
+            <span class="chip">Web Exploitation</span>
+            <span class="chip">Reverse Engineering</span>
+            <span class="chip">Digital Forensics</span>
+            <span class="chip">Cryptography</span>
+            <span class="chip">Threat Analysis</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED WORK -->
+    <section id="work" class="section container">
+      <div class="section-head row">
+        <div>
+          <p class="eyebrow mono">03 // selected builds</p>
+          <h2>Featured Work</h2>
+        </div>
+        <div class="filters mono" role="group" aria-label="Filter projects by domain">
+          <button class="filter-btn active" data-filter="all" type="button">All</button>
+          <button class="filter-btn" data-filter="ml" type="button">ML / AI</button>
+          <button class="filter-btn" data-filter="data" type="button">Data &amp; Web</button>
+          <button class="filter-btn" data-filter="creative" type="button">Creative / WIP</button>
+        </div>
+      </div>
+
+      <div class="projects-grid">
+        <article class="card project-card" data-category="ml">
+          <div class="project-top">
+            <span class="badge blue mono">ML / SPEECH</span>
+            <span class="vis mono public">public</span>
+          </div>
+          <h3>naib-hassaniya-tts</h3>
+          <p>
+            End-to-end LoRA fine-tuning of OmniVoice for Hassaniya Arabic TTS on a single T4 GPU, featuring automated audio filtering, Gemini Tashkeel optimization, and <code>-16 LUFS</code> mastering.
+          </p>
+          <div class="project-meta mono">
+            <span>Python · PyTorch · PEFT · Gemini</span>
+            <a href="https://github.com/lebatt1212/naib-hassaniya-tts" target="_blank" rel="noopener noreferrer">Repo ↗</a>
+          </div>
+        </article>
+
+        <article class="card project-card" data-category="ml data">
+          <div class="project-top">
+            <span class="badge cyan mono">AI / PIPELINE</span>
+            <span class="vis mono private">private · team</span>
+          </div>
+          <h3>Dhakira</h3>
+          <p>
+            Multilingual historical archive assistant (<code>yt-dlp</code> → Whisper → Groq LLM → TTS) with timestamped, source-grounded Q&amp;A and a password-protected admin studio.
+          </p>
+          <div class="project-meta mono">
+            <span>FastAPI · SQLite · Whisper · LLM</span>
+            <span class="muted">Case Study</span>
+          </div>
+        </article>
+
+        <article class="card project-card" data-category="data">
+          <div class="project-top">
+            <span class="badge green mono">FULL-STACK / DATA</span>
+            <span class="vis mono private">private</span>
+          </div>
+          <h3>ShaabData</h3>
+          <p>
+            Authenticated cohort web platform with member profiles, media gallery uploads, live shoutouts, and polls deployed with Gunicorn, PostgreSQL, and Railway.
+          </p>
+          <div class="project-meta mono">
+            <span>Flask · PostgreSQL · JS · Shell</span>
+            <span class="muted">Case Study</span>
+          </div>
+        </article>
+
+        <article class="card project-card" data-category="data">
+          <div class="project-top">
+            <span class="badge purple mono">WEB / TERMINAL</span>
+            <span class="vis mono public">public · team</span>
+          </div>
+          <h3>DefiS5-ByteStorm</h3>
+          <p>
+            Nuit de l'Info 2026 explorer cockpit serving both an interactive React web interface and an 80-column <code>curl</code>-native terminal app from the same domain.
+          </p>
+          <div class="project-meta mono">
+            <span>Django REST · React · Docker</span>
+            <a href="https://github.com/i21072etu-spec/DefiS5-ByteStorm" target="_blank" rel="noopener noreferrer">Repo ↗</a>
+          </div>
+        </article>
+
+        <article class="card project-card" data-category="creative">
+          <div class="project-top">
+            <span class="badge cyan mono">CREATIVE DEV</span>
+            <span class="vis mono private">private</span>
+          </div>
+          <h3>ESP_DC</h3>
+          <p>
+            Lightweight 60 FPS animated brand identity reveal built with HTML5 Canvas and vanilla JavaScript for the ESP Data Club with zero external dependencies.
+          </p>
+          <div class="project-meta mono">
+            <span>JavaScript · HTML5 Canvas · CSS</span>
+            <span class="muted">Showcase</span>
+          </div>
+        </article>
+
+        <article class="card project-card" data-category="creative">
+          <div class="project-top">
+            <span class="badge purple mono">RESEARCH / PEI</span>
+            <span class="vis mono private">private · wip</span>
+          </div>
+          <h3>RASSAD</h3>
+          <p>
+            Active PEI engineering project currently in initial scoping, architecture design, and foundational setup.
+          </p>
+          <div class="project-meta mono">
+            <span>In progress</span>
+            <span class="muted">Coming soon</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECURITY TERMINAL -->
+    <section id="security" class="section container">
+      <div class="section-head">
+        <p class="eyebrow mono">04 // security lab</p>
+        <h2>CTF &amp; Security Corner</h2>
+      </div>
+      <div class="terminal card">
+        <div class="terminal-bar">
+          <span class="t-dot red"></span>
+          <span class="t-dot yellow"></span>
+          <span class="t-dot green"></span>
+          <span class="terminal-title mono">lebatt1212@sec:~</span>
+        </div>
+        <div class="terminal-body mono">
+          <p><span class="t-prompt">$</span> whoami --mode=security</p>
+          <p class="t-out">Cybersecurity Analyst &amp; CTF Player · building defensive instincts through offensive practice.</p>
+          <p><span class="t-prompt">$</span> cat focus_areas.txt</p>
+          <p class="t-out">• Web Exploitation &nbsp;&nbsp;• Reverse Engineering &nbsp;&nbsp;• Digital Forensics<br/>• Cryptography &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;• Threat Analysis &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;• Exploit Scripting</p>
+          <p><span class="t-prompt">$</span> ls ./writeups</p>
+          <p class="t-out muted">Public CTF writeups &amp; lab notes repository coming soon.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONNECT -->
+    <section id="connect" class="section container">
+      <div class="card connect-card">
+        <div>
+          <p class="eyebrow mono">05 // contact</p>
+          <h2>Let's build something resilient.</h2>
+          <p class="muted">Open to collaborations in Data Science, Data Engineering, AI pipelines, and Cybersecurity.</p>
+        </div>
+        <div class="connect-actions">
+          <a href="https://github.com/lebatt1212" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/lebate/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">LinkedIn ↗</a>
+          <a href="mailto:261212@esp.mr" class="btn btn-primary">261212@esp.mr</a>
+          <button id="copy-email" class="btn btn-ghost mono" type="button" data-email="261212@esp.mr">Copy Email</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container mono">
+    <span>© <span id="year">2026</span> lebatt1212</span>
+    <span>Data · Pipelines · Security</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
