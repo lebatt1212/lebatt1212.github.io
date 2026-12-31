@@ -21,8 +21,8 @@
       <ul class="nav-links">
         <li><a href="#pillars">Pillars</a></li>
         <li><a href="#stack">Stack</a></li>
-        <li><a href="#work">Work</a></li>
         <li><a href="#roadmap">Roadmap</a></li>
+        <li><a href="#work">Work</a></li>
         <li><a href="#security">Security</a></li>
         <li><a href="#connect">Connect</a></li>
       </ul>
@@ -192,11 +192,110 @@
       </div>
     </section>
 
+    <!-- ACTIVE ROADMAP (NO LINKS TO PRIVATE REPOS) -->
+    <section id="roadmap" class="section container">
+      <div class="section-head">
+        <p class="eyebrow mono">03 // active roadmap</p>
+        <h2>Currently Building</h2>
+      </div>
+      <div class="projects-grid">
+        <article class="card project-card">
+          <div class="project-top">
+            <span class="badge blue mono">DATA ENG · SECURITY</span>
+            <span class="vis mono dev">in development</span>
+          </div>
+          <h3>Threat Intelligence Pipeline</h3>
+          <p>
+            End-to-end ingestion, normalization, and enrichment of public IOC threat feeds into a query-ready analytical warehouse.
+          </p>
+          <div class="project-meta mono">
+            <span>Python · SQL · Airflow · dbt · Docker</span>
+            <span class="muted">Private</span>
+          </div>
+        </article>
+
+        <article class="card project-card">
+          <div class="project-top">
+            <span class="badge green mono">DATA SCIENCE · SECURITY</span>
+            <span class="vis mono dev">in development</span>
+          </div>
+          <h3>Sentinel IDS-ML</h3>
+          <p>
+            Real-time network &amp; log anomaly/intrusion detection engine with precision-recall evaluation and a FastAPI scoring service.
+          </p>
+          <div class="project-meta mono">
+            <span>Python · Scikit-learn · PyTorch · FastAPI</span>
+            <span class="muted">Private</span>
+          </div>
+        </article>
+
+        <article class="card project-card">
+          <div class="project-top">
+            <span class="badge cyan mono">DATA ENGINEERING</span>
+            <span class="vis mono dev">in development</span>
+          </div>
+          <h3>Modern Lakehouse / ELT</h3>
+          <p>
+            Medallion (Bronze → Silver → Gold) ELT analytics platform with automated data quality gates and BI-ready marts.
+          </p>
+          <div class="project-meta mono">
+            <span>Python · SQL · DuckDB · dbt · Docker</span>
+            <span class="muted">Private</span>
+          </div>
+        </article>
+
+        <article class="card project-card">
+          <div class="project-top">
+            <span class="badge purple mono">CTF · SECURITY</span>
+            <span class="vis mono dev">in development</span>
+          </div>
+          <h3>CTF Exploit Lab</h3>
+          <p>
+            Private exploit development and CTF sandbox with C/Python/Bash helper scripts feeding finished writeups to public <code>ctf-writeups</code>.
+          </p>
+          <div class="project-meta mono">
+            <span>Python · C · Bash · pwntools</span>
+            <span class="muted">Private</span>
+          </div>
+        </article>
+
+        <article class="card project-card">
+          <div class="project-top">
+            <span class="badge cyan mono">SECURITY · POLYGLOT</span>
+            <span class="vis mono dev">in development</span>
+          </div>
+          <h3>Recon Scout CLI</h3>
+          <p>
+            Fast, modular, rate-limited CLI for authorized enumeration, parsing, and structured JSON/Markdown reporting.
+          </p>
+          <div class="project-meta mono">
+            <span>Go · Python · Docker</span>
+            <span class="muted">Private</span>
+          </div>
+        </article>
+
+        <article class="card project-card">
+          <div class="project-top">
+            <span class="badge blue mono">DATA SCIENCE</span>
+            <span class="vis mono dev">in development</span>
+          </div>
+          <h3>ML Forecast Engine</h3>
+          <p>
+            Reproducible applied ML forecasting system with leakage-free time-series CV, MLflow experiment tracking, and FastAPI serving.
+          </p>
+          <div class="project-meta mono">
+            <span>Python · SQL · MLflow · FastAPI</span>
+            <span class="muted">Private</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
     <!-- FEATURED WORK -->
     <section id="work" class="section container">
       <div class="section-head row">
         <div>
-          <p class="eyebrow mono">03 // selected builds</p>
+          <p class="eyebrow mono">04 // selected builds</p>
           <h2>Featured Work</h2>
         </div>
         <div class="filters mono" role="group" aria-label="Filter projects by domain">
@@ -295,105 +394,6 @@
           <div class="project-meta mono">
             <span>In progress</span>
             <span class="muted">Coming soon</span>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- ACTIVE ROADMAP (NO LINKS TO PRIVATE REPOS) -->
-    <section id="roadmap" class="section container">
-      <div class="section-head">
-        <p class="eyebrow mono">04 // active roadmap</p>
-        <h2>Currently Building</h2>
-      </div>
-      <div class="projects-grid">
-        <article class="card project-card">
-          <div class="project-top">
-            <span class="badge blue mono">DATA ENG · SECURITY</span>
-            <span class="vis mono dev">in development</span>
-          </div>
-          <h3>Threat Intelligence Pipeline</h3>
-          <p>
-            End-to-end ingestion, normalization, and enrichment of public IOC threat feeds into a query-ready analytical warehouse.
-          </p>
-          <div class="project-meta mono">
-            <span>Python · SQL · Airflow · dbt · Docker</span>
-            <span class="muted">Private</span>
-          </div>
-        </article>
-
-        <article class="card project-card">
-          <div class="project-top">
-            <span class="badge green mono">DATA SCIENCE · SECURITY</span>
-            <span class="vis mono dev">in development</span>
-          </div>
-          <h3>Sentinel IDS-ML</h3>
-          <p>
-            Real-time network &amp; log anomaly/intrusion detection engine with precision-recall evaluation and a FastAPI scoring service.
-          </p>
-          <div class="project-meta mono">
-            <span>Python · Scikit-learn · PyTorch · FastAPI</span>
-            <span class="muted">Private</span>
-          </div>
-        </article>
-
-        <article class="card project-card">
-          <div class="project-top">
-            <span class="badge cyan mono">DATA ENGINEERING</span>
-            <span class="vis mono dev">in development</span>
-          </div>
-          <h3>Modern Lakehouse / ELT</h3>
-          <p>
-            Medallion (Bronze → Silver → Gold) ELT analytics platform with automated data quality gates and BI-ready marts.
-          </p>
-          <div class="project-meta mono">
-            <span>Python · SQL · DuckDB · dbt · Docker</span>
-            <span class="muted">Private</span>
-          </div>
-        </article>
-
-        <article class="card project-card">
-          <div class="project-top">
-            <span class="badge purple mono">CTF · SECURITY</span>
-            <span class="vis mono dev">in development</span>
-          </div>
-          <h3>CTF Exploit Lab</h3>
-          <p>
-            Private exploit development and CTF sandbox with C/Python/Bash helper scripts feeding finished writeups to public <code>ctf-writeups</code>.
-          </p>
-          <div class="project-meta mono">
-            <span>Python · C · Bash · pwntools</span>
-            <span class="muted">Private</span>
-          </div>
-        </article>
-
-        <article class="card project-card">
-          <div class="project-top">
-            <span class="badge cyan mono">SECURITY · POLYGLOT</span>
-            <span class="vis mono dev">in development</span>
-          </div>
-          <h3>Recon Scout CLI</h3>
-          <p>
-            Fast, modular, rate-limited CLI for authorized enumeration, parsing, and structured JSON/Markdown reporting.
-          </p>
-          <div class="project-meta mono">
-            <span>Go · Python · Docker</span>
-            <span class="muted">Private</span>
-          </div>
-        </article>
-
-        <article class="card project-card">
-          <div class="project-top">
-            <span class="badge blue mono">DATA SCIENCE</span>
-            <span class="vis mono dev">in development</span>
-          </div>
-          <h3>ML Forecast Engine</h3>
-          <p>
-            Reproducible applied ML forecasting system with leakage-free time-series CV, MLflow experiment tracking, and FastAPI serving.
-          </p>
-          <div class="project-meta mono">
-            <span>Python · SQL · MLflow · FastAPI</span>
-            <span class="muted">Private</span>
           </div>
         </article>
       </div>
