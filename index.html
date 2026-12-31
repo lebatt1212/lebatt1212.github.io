@@ -25,9 +25,16 @@
         <li><a href="#security">Security</a></li>
         <li><a href="#connect">Connect</a></li>
       </ul>
-      <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle color theme" title="Toggle theme">
-        <span id="theme-icon" class="mono">☀</span>
-      </button>
+      <div class="theme-picker" role="group" aria-label="Color theme">
+        <span class="swatch-dot" id="theme-swatch" aria-hidden="true"></span>
+        <select id="theme-select" class="theme-select mono" aria-label="Select portfolio theme">
+          <option value="tokyo-night">Tokyo Night</option>
+          <option value="matrix">Cyber Matrix</option>
+          <option value="dracula">Dracula</option>
+          <option value="nord">Nord</option>
+          <option value="light">Daylight</option>
+        </select>
+      </div>
     </nav>
   </header>
 
