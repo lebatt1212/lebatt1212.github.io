@@ -1,18 +1,30 @@
-// Theme toggle (persisted in localStorage)
+// Multi-theme switcher (persisted in localStorage)
 const root = document.documentElement;
-const themeToggle = document.getElementById("theme-toggle");
-const themeIcon = document.getElementById("theme-icon");
+const themeSelect = document.getElementById("theme-select");
+const themeSwatch = document.getElementById("theme-swatch");
 
-const savedTheme = localStorage.getItem("theme") || "dark";
-root.setAttribute("data-theme", savedTheme);
-themeIcon.textContent = savedTheme === "dark" ? "☀" : "☾";
+const THEME_SWATCHES = {
+  "tokyo-night": "#7aa2f7",
+  matrix: "#00ff9d",
+  dracula: "#bd93f9",
+  nord: "#88c0d0",
+  light: "#2e4b9e"
+};
 
-themeToggle.addEventListener("click", () => {
-  const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
-  root.setAttribute("data-theme", next);
-  localStorage.setItem("theme", next);
-  themeIcon.textContent = next === "dark" ? "☀" : "☾";
-});
+function applyTheme(theme) {
+  const valid = THEME_SWATCHES[theme] ? theme : "tokyo-night";
+  root.setAttribute("data-theme", valid);
+  localStorage.setItem("theme", valid);
+  if (themeSelect) themeSelect.value = valid;
+  if (themeSwatch) themeSwatch.style.background = THEME_SWATCHES[valid];
+}
+
+const initialTheme = localStorage.getItem("theme");
+applyTheme(initialTheme === "dark" ? "tokyo-night" : initialTheme || "tokyo-night");
+
+if (themeSelect) {
+  themeSelect.addEventListener("change", (e) => applyTheme(e.target.value));
+}
 
 // Subtle role rotator in hero
 const roles = [
